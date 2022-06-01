@@ -20,7 +20,7 @@ Enthaltene Beispiele sind
 
 Bsp: Compilieren von Dhrystone benchmark
 
-avg@Andi1:/mnt/c/SysGCC/m68k-elf/Examples/dhry$ make
+`avg@Andi1:/mnt/c/SysGCC/m68k-elf/Examples/dhry$ make
 m68k-elf-gcc.exe -c -g -Os -m68000 -Wall -fomit-frame-pointer -nostartfiles -std=gnu99 -Dndrcomp   dhry.c -o obj/dhry.o
 dhry.c:481:18: warning: conflicting types for built-in function 'malloc' [enabled by default]
  extern char     *malloc ();
@@ -45,4 +45,4 @@ m68k-elf-objcopy.exe --only-section=.text --only-section=.rodata --only-section=
 m68k-elf-objcopy.exe --output-target=binary ./_out/dhry.elf ./_out/dhry.68k
 m68k-elf-size.exe ./_out/*.elf
    text    data     bss     dec     hex filename
-  35168    2400   12930   50498    c542 ./_out/dhry.elf
+  35168    2400   12930   50498    c542 ./_out/dhry.elf`
