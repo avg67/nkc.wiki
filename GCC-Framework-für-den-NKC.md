@@ -3,3 +3,12 @@
 
 Damit es problemlos läuft brauchst man entweder Cygwin (https://cygwin.com/install.html) oder MSYS2 (https://www.msys2.org/wiki/MSYS2-installation/) oder (wie ich) die Linux Bash Shell für Windows (da kannst du Linux Programme auf Windows laufen lassen) - siehe https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/
 
+Dabei ist auch eine Library (inkl. newlib-stub) im Spiel.
+
+Diese ist im Verzeichnis  "SysGCC/m68k-elf/nkc_common/"
+Den CPU-Typ (68008, 68000, 68020), sowie die I/O-Addressen stellst man im folgenden .h file ein: **SysGCC/m68k-elf/m68k-elf/include/ndrcomp/target.h**
+
+-> Nach dem Ändern musst man auch die nkc_common Library neu compilieren (und installieren)!
+
+Das macht man wie folgt:
+`make; make install`
