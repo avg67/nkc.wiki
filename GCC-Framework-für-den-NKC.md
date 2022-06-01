@@ -8,7 +8,7 @@ Dabei ist auch eine Library (inkl. newlib-stub) im Spiel.
 Diese ist im Verzeichnis  "SysGCC/m68k-elf/nkc_common/"
 Den CPU-Typ (68008, 68000, 68020), sowie die I/O-Addressen stellst man im folgenden .h file ein: **SysGCC/m68k-elf/m68k-elf/include/ndrcomp/target.h**
 
--> Nach dem Ändern musst man auch die nkc_common Library neu compilieren (und installieren)!
+-> Nach dem ändern musst man auch die nkc_common Library neu compilieren (und installieren)!
 
 Das macht man wie folgt:
 
@@ -22,3 +22,4 @@ Bsp: Compilieren von Dhrystone benchmark
 
    `avg@Andi1:/mnt/c/SysGCC/m68k-elf/Examples/dhry$ make`
 
+Danach ist das Ergebnis (Jados Executable) im Unterverzeichnis _out/  (dhry.68k)
