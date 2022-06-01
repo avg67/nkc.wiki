@@ -1,5 +1,10 @@
+Dieses basiert auf den SysGCC (https://gnutoolchains.com/m68k-elf/) + Newlib
+
+Installation komplett (Compiler + NKC-Libs):
 1. Download SysGCC (+ NKC Libs) von: https://www.dropbox.com/s/kyiu6gsimt5o8tr/SysGCC.zip?dl=0
-2. zip file nach C:\SysGCC extrahieren
+2. Zip file nach C:\SysGCC extrahieren
+
+Alternativ können hier nur das delta (NKC-Libs) runter gelade werden wenn den Compiler schon jemand installiert hat bzw. selber installieren will: https://www.dropbox.com/s/jrd6f06evnamlp6/SysGCC-delta.zip?dl=0
 
 Damit es problemlos läuft brauchst man entweder Cygwin (https://cygwin.com/install.html) oder MSYS2 (https://www.msys2.org/wiki/MSYS2-installation/) oder (wie ich) die Linux Bash Shell für Windows (da kannst du Linux Programme auf Windows laufen lassen) - siehe https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/
 
