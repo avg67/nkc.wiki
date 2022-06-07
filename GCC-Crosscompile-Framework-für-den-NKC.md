@@ -15,7 +15,7 @@ Den CPU-Typ (68008, 68000, 68020), sowie die I/O-Addressen stellst man im folgen
 
 -> Nach dem ändern musst man auch die nkc_common Library neu compilieren (und installieren)!
 
-Das macht man wie folgt:
+Das macht man wie folgt (im Verzeichnis m68k-elf/nkc_common):
 
 `make; make install`
 
