@@ -5,5 +5,7 @@
 Die Tastatur (key) erfolgt dabei via virt. RS232 Schnittstelle wenn man das Tang-Nano an den PC ansteckst (bei mir z.B. COM11) mit 9600 Baud. 
 * Ein SD-Card Image für 68k (Jados): https://github.com/avg67/nkc/blob/main/SW/Disks/sdcard_image_1GB_nkc_tang_nano_16_11_24.zip (Inhalt siehe A:Inhalt.txt)
 * SD-Card Image für Z80 (CPM2.2): https://nkcforum.de/ndr/hardware/neu/mspeicher/sdio/index.html
+* Schaltplan für die NKC-Busanbindung: https://github.com/avg67/nkc/blob/main/KiCad/GDP_FPGA_III/gdp.pdf
+Diese funktioniert sowohl für Master (=CPU) als auch Slave (GDP mit ext. CPU) Betrieb inkl. PS/2 Ports für Maus und Tastatur.
 
 https://nkcforum.de/index.html
