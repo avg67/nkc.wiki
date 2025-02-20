@@ -4,7 +4,7 @@ Installation komplett (Compiler + NKC-Libs):
 1. Download SysGCC (+ NKC Libs) von: https://www.dropbox.com/scl/fi/uo0j8um2nib26ok517evz/SysGCC.zip?rlkey=2an1ntwsj0x3a69rs0o4nkhvw&st=boo4i5mo&dl=0
 2. Zip file nach C:\SysGCC extrahieren
 
-Alternativ können hier nur das delta (NKC-Libs) runter gelade werden wenn den Compiler schon jemand installiert hat bzw. selber installieren will: https://www.dropbox.com/s/jrd6f06evnamlp6/SysGCC-delta.zip?dl=0
+Alternativ können hier nur das delta (NKC-Libs) runter geladen werden wenn den Compiler schon jemand installiert hat bzw. selber installieren will: https://github.com/avg67/nkc/tree/main/SW/SysGCC-delta
 
 Damit es problemlos läuft brauchst man entweder Cygwin (https://cygwin.com/install.html) oder MSYS2 (https://www.msys2.org/wiki/MSYS2-installation/) oder (wie ich) die Linux Bash Shell für Windows - siehe https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/
 
