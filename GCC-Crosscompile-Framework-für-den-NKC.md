@@ -1,7 +1,7 @@
 Dieses basiert aktuell auf dem SysGCC + Newlib (https://gnutoolchains.com/m68k-elf/)
 
 Installation komplett (Compiler + NKC-Libs):
-1. Download SysGCC (+ NKC Libs) von: https://www.dropbox.com/scl/fi/uo0j8um2nib26ok517evz/SysGCC.zip?rlkey=2an1ntwsj0x3a69rs0o4nkhvw&st=boo4i5mo&dl=0
+1. Download SysGCC (+ NKC Libs) von: https://github.com/avg67/nkc/blob/main/SW/SysGCC.zip
 2. Zip file nach C:\SysGCC extrahieren
 
 Alternativ können hier nur das delta (NKC-Libs) runter geladen werden wenn den Compiler schon jemand installiert hat bzw. selber installieren will: https://github.com/avg67/nkc/tree/main/SW/SysGCC-delta
